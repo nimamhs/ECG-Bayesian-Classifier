@@ -1,0 +1,64 @@
+{
+    "random_seed": 42,
+    "n_features": 187,
+    "train_samples": 11641,
+    "test_samples": 2911,
+    "class_counts_train": {
+        "normal": 3237,
+        "abnormal": 8404
+    },
+    "class_counts_test": {
+        "normal": 809,
+        "abnormal": 2102
+    },
+    "priors": {
+        "0": 0.2780688944248776,
+        "1": 0.7219311055751224
+    },
+    "cost_matrix": {
+        "C_FN": 5,
+        "C_FP": 1
+    },
+    "thresholds": {
+        "default": 0.5,
+        "cost_sensitive": 0.16666666666666666
+    },
+    "auc": 0.8665212599925434,
+    "default_rule": {
+        "TPR": 0.7121788772597526,
+        "FPR": 0.1161928306551298,
+        "precision": 0.9409176618478944,
+        "F1": 0.8107,
+        "confusion_matrix": [
+            [
+                715,
+                94
+            ],
+            [
+                605,
+                1497
+            ]
+        ]
+    },
+    "cost_sensitive_rule": {
+        "TPR": 0.7150333016175071,
+        "FPR": 0.12237330037082818,
+        "precision": 0.9382022471910112,
+        "F1": 0.8116,
+        "confusion_matrix": [
+            [
+                710,
+                99
+            ],
+            [
+                599,
+                1503
+            ]
+        ]
+    },
+    "sensitivity_analysis": {
+        "full_covariance_auc": 0.8665212599925434,
+        "diagonal_covariance_auc": 0.7787674108712757,
+        "shared_covariance_auc": 0.8459510572660801
+    }
+}
