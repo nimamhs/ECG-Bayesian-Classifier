@@ -23,6 +23,25 @@ Statistical Pattern Recognition course project — **Bayesian decision theory wi
 
 ---
 
+## Dataset Attribution and Licensing
+
+This project uses the PTB Diagnostic ECG subset from the
+ECG Heartbeat Categorization Dataset.
+
+Original dataset source:
+https://www.kaggle.com/datasets/shayanfazeli/heartbeat
+
+Original research reference:
+Kachuee, M., Fazeli, S., & Sarrafzadeh, M. (2018).
+ECG Heartbeat Classification: A Deep Transferable Representation.
+
+The dataset is not included in this repository.
+Its licensing terms are separate from the MIT license
+covering the original code in this repository.
+
+Please refer to the original dataset page and its
+underlying data sources for applicable usage terms.
+
 ## Project Structure
 
     ecg-bayesian-classifier/
